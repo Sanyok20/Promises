@@ -1,0 +1,29 @@
+body {
+    font-family: Arial;
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+ }
+
+.users, .todos {
+    width: 50%;
+    border: 1px solid #ccc;
+    padding: 10px;
+ }
+
+.user {
+    cursor: pointer;
+    padding: 5px;
+}
+
+.user:hover {
+    background-color: #f0f0f0;
+ }
+
+.done {
+    color: green;
+}
+
+.not-done {
+    color: red;
+}
